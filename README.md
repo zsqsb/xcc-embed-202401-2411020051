@@ -21,8 +21,8 @@ xcc-embed-202401-2411020051
 ├── lab01-led        # 实验1：LED流水灯
 ├── lab02-keyboard   # 实验2：矩阵键盘寄存器扫描与键值显示
 ├── lab03-PWM_BreathingLED   # 实验3：PWM调光与按键控制呼吸灯
-├── lab04-UART_Mobile_Web   # 实验4：串口上报与手机网页检测
-
+└──lab04-UART_Mobile_Web   # 实验4：串口上报与手机网页检测
+```
 ## .gitignore 功能说明
 过滤Keil、STM32CubeMX编译临时文件、axf、hex以及庞大的HAL驱动库Drivers文件夹，只保留核心工程源码。
 
